@@ -23,6 +23,7 @@
 <main id="app" class="hidden">
   <tabs>
     <button class="tab-btn active" data-tab="projects" onclick="switchTab('projects')">Projects</button>
+    <button class="tab-btn" data-tab="overview" onclick="switchTab('overview')">Resume overview</button>
     <button class="tab-btn" data-tab="experience" onclick="switchTab('experience')">Experience</button>
     <button class="tab-btn" data-tab="resume" onclick="switchTab('resume')">Resume data</button>
   </tabs>
@@ -33,6 +34,14 @@
     <div class="actions">
       <button class="btn-primary" onclick="saveProjects()">Save changes</button>
       <span id="status"></span>
+    </div>
+  </section>
+
+  <section id="tab-overview" class="hidden">
+    <div id="resume-overview"></div>
+    <div class="actions">
+      <button class="btn-primary" onclick="saveOverview()">Save changes</button>
+      <span id="status-overview"></span>
     </div>
   </section>
 

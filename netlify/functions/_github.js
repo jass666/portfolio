@@ -6,7 +6,7 @@
 // only exists in Netlify's function runtime, never sent to the browser.
 
 const OWNER = process.env.GITHUB_OWNER || "jass666";
-const REPO = process.env.GITHUB_REPO || "jaswant-kanojia";
+const REPO = process.env.GITHUB_REPO || "portfolio";
 const BRANCH = process.env.GITHUB_BRANCH || "main";
 
 function apiHeaders() {

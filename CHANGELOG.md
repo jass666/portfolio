@@ -2,6 +2,19 @@
 
 All notable changes to this portfolio site are documented here.
 
+## v1.3 — SEO & paid-ads positioning, repo rename (2026-11-28)
+
+### Changed
+- Repositioned the site and downloadable resume from Marketing Operations / MarTech to
+  Digital Marketing, SEO & Paid Ads: new title, hero, meta tags, structured data,
+  experience bullets, and a Paid Media (Meta Ads & Google Ads) section.
+- Updated figures: 1100+ leads managed, 25 locations (GBP now 17 / 25).
+- Replaced the "₹0 active paid ad spend" gauge with ~600 recovered Meta leads and
+  50,000+ WhatsApp contacts; hero gauges now support a `data-prefix` and format large numbers.
+- Repo renamed to `jass666/portfolio`; updated `Push.ps1`, `.env.example`,
+  `_github.js` default, and `SETUP.md`. Netlify's `GITHUB_REPO` env var must be
+  set to `portfolio` too.
+
 ## v1.2 — Admin panel, editable content, resume export (2026-09-14)
 
 ### Added

@@ -45,7 +45,7 @@ admin.html                          the admin panel (Netlify Identity gated)
 netlify.toml                        tells Netlify where the Functions live
 Jaswant_Kanojia_Resume.docx         a sample export, pre-generated and visually verified, for reference
 SETUP.md                            this file
-Push.ps1                            force-pushes this folder to jass666/jaswant-kanojia
+Push.ps1                            force-pushes this folder to jass666/portfolio
 Push_Launcher.bat                   double-click entry point for Push.ps1
 .env                                 local env values for `netlify dev` — fill in and never commit
 .env.example                        safe-to-commit template showing which keys are required
@@ -121,11 +121,9 @@ Fill in the real values in `.env` (keep it local — never commit it,
 | `GITHUB_BRANCH` | `main` |
 | `ADMIN_EMAIL` | `jaswantkanojia4@gmail.com` |
 
-> `GITHUB_REPO` is assumed to be `jaswant-kanojia` (from the zip
-> filename `jaswant-kanojia-main.zip`, which is what GitHub names a
-> zip download of a repo called `jaswant-kanojia` on branch `main`).
-> If that's not the actual repo name, just correct the env var —
-> nothing else changes.
+> `GITHUB_REPO` is `portfolio` (the repo was renamed from `jaswant-kanojia`).
+> If you rename it again, update this env var in Netlify and `REMOTE_URL`
+> in `Push.ps1`.
 
 ### 4. Turn on Netlify Identity, invite only yourself
 Site settings → Identity → Enable Identity.
